@@ -1,0 +1,6 @@
+{
+  "name": "skill-start",
+  "version": "0.3.0",
+  "description": "Skill-Übersicht nach Themen: ein Klick öffnet einen neuen Chat mit dem gewählten Skill",
+  "types": "./types/index.d.ts"
+}
